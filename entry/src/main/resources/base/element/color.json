@@ -1,0 +1,49 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+
+    {
+      "name": "bg_item_light_setting_home",
+      "value": "#FFFFF7F7"
+    },
+
+    {
+      "name": "color_on_surface",
+      "value": "#FF151414"
+    },
+    {
+      "name": "color_home_bg",
+      "value": "#FF070817"
+    },
+    {
+      "name": "item_label_start",
+      "value": "#FF4ECDC4"
+    },
+    {
+      "name": "item_label_end",
+      "value": "#FF556270"
+    },
+    {
+      "name": "web_socket_padding",
+      "value": "#FFE0E0E0"
+    },{
+      "name": "bg_edit_text_dialog",
+      "value": "#121529"
+    },{
+      "name": "stroke_edit_text_dialog",
+      "value": "#2e3754"
+    },{
+      "name": "btn_padding_line",
+      "value": "#5988FF"
+    },{
+      "name": "setting_label_with_value_start",
+      "value": "#1f263c"
+    },{
+      "name": "setting_label_with_value_end",
+      "value": "#272f49"
+    }
+  ]
+}

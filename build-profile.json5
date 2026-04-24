@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\ASUS\\.ohos\\config\\default_FaceRecognitionHarmony_lFEC-qVdrHF_qDjKh1aXULflzKnBJMijWvR2VeWTZcg=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B85F17678DDAF3C0BF72BC3FB35B97A5645BDECBD085E6E69197B4DB61532A2326D360BAD1AB3DF",
+          "profile": "C:\\Users\\ASUS\\.ohos\\config\\default_FaceRecognitionHarmony_lFEC-qVdrHF_qDjKh1aXULflzKnBJMijWvR2VeWTZcg=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\ASUS\\.ohos\\config\\default_FaceRecognitionHarmony_lFEC-qVdrHF_qDjKh1aXULflzKnBJMijWvR2VeWTZcg=.p12",
+          "storePassword": "0000001BD040EFC59F47D3F211BE0511C474705FC9C44558915BA0C25091D3F133750EC16641F2CA29F425"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "5.0.3(15)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
