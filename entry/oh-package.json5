@@ -6,7 +6,7 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "@tencent/mmkv": "2.2.2"
+    "@tencent/mmkv": "2.4.0"
   }
 }
 
